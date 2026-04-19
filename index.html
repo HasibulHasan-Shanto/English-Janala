@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Janala</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <section class="bg-[#BADEFF] p-5">
+        <header class="max-w-[1400px] mx-auto">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="flex items-center  font-medium text-3xl">
+                        English
+                        <img src="./assets/logo.png" alt="">
+                        জানাল
+                    </h1>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="#faq">
+                        <button
+                            class="border border-[#422AD5] rounded-sm py-1 px-3 font-semibold text-[14px] text-[#422AD5]">
+                            <i class="fa-solid fa-circle-question"></i>
+                            FAQ
+                        </button>
+                    </a>
+                    <a href="#lesson-part">
+                        <button
+                            class="border border-[#422AD5] rounded-sm py-1 px-3 font-semibold text-[14px] text-[#422AD5]">
+                            <i class="fa-solid fa-book-open"></i>
+                            Learn
+                        </button>
+                    </a>
+                    <button
+                        class="border border-[#422AD5] rounded-sm py-1 px-3 font-semibold text-[14px] text-[#422AD5]">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        Logout
+                    </button>
+                </div>
+            </div>
+        </header>
+    </section>
+    <section class="max-w-[1400px] mx-auto">
+        <div class="flex items-center justify-between">
+            <div class="">
+                <h1 class="banner-title font-bold text-[48px]">
+                    <Span class="text-[#00BCFF]">
+                        English
+                    </Span>
+                    is Easy!!
+                </h1>
+                <p class="banner-paragraph font-medium text-[18px] text-[#18181B]">
+                    আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা <br>আপনার দক্ষতা বাড়াতে চান,
+                    আমাদের Interactive Lessons
+                    আপনাকে নিয়ে<br> যাবে অন্য একটি Level এ
+                </p>
+            </div>
+            <img src="./assets/hero-student.png" alt="">
+        </div>
+    </section>
+    <section id="lesson-part" class="max-w-[1400px] mx-auto mt-30">
+        <div>
+            <h1 class="font-bold text-[48px] text-center">
+                <Span class="text-[#00BCFF]">
+                    Let's
+                </Span>
+                Learn Vocabularies
+            </h1>
+            <div id="lesson-btn" class="flex gap-2 justify-center mb-10 mt-4">
+
+            </div>
+            <div class="bg-gray-200 p-6 rounded-xl">
+                <div id="lesson-container" class="grid grid-cols-3 gap-4 min-h-[300px]">
+                    <div class="col-span-3 flex justify-center items-center min-h-[300px]">
+                        <div id="card" class=" bg-white shadow-lg rounded-xl p-10 text-center border w-[700px]">
+                            <h2 class="text-2xl font-bold text-gray-700 mb-2">
+                                😢 Haven't select any lessons yet.
+                            </h2>
+                            <p class="text-gray-500">
+                                Please Select Any Lesson
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <section id="model" class="max-w-[1400px] mx-auto flex justify-center">
+        <!-- Open the modal using ID.showModal() method -->
+        <div class="">
+            <dialog id="my_modal_3" class="modal">
+                <div id="modal-content" class="modal-box">
+
+                </div>
+            </dialog>
+        </div>
+    </section>
+    <section id="faq" class="max-w-[1400px] mx-auto mt-30">
+        <div>
+            <h1 class="font-bold text-[48px] text-center mb-20">
+                <Span class="text-[#00BCFF]">
+                    Frequently
+                </Span>
+                Asked Questions
+            </h1>
+            <div class="bg-gray-300 p-5 rounded-md mb-2">
+                <div class="flex items-center justify-between ">
+                    <h4 class="font-bold mb-2">
+                        1. How can I start learning English on this website?
+                    </h4>
+                    <div class="plus-icon">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="hidden minus-icon">
+                        <i class="fa-solid fa-minus"></i>
+                    </div>
+                </div>
+                <div class="hidden paragraph">
+                    <p class="">
+                        You can start by exploring our beginner lessons, interactive exercises, and quizzes. We also
+                        offer structured courses to
+                        guide you step by step.
+                    </p>
+                </div>
+            </div>
+            <div class="bg-gray-300 p-5 rounded-md mb-2">
+                <div class="flex items-center justify-between ">
+                    <h4 class="font-bold mb-2">
+                        2. Is this website free to use?
+                    </h4>
+                    <div class="plus-icon">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="hidden minus-icon">
+                        <i class="fa-solid fa-minus"></i>
+                    </div>
+                </div>
+                <div class="hidden paragraph">
+                    <p class="">
+                        You can start by exploring our beginner lessons, interactive exercises, and quizzes. We also
+                        offer structured courses to
+                        guide you step by step.
+                    </p>
+                </div>
+            </div>
+            <div class="bg-gray-300 p-5 rounded-md mb-2">
+                <div class="flex items-center justify-between ">
+                    <h4 class="font-bold mb-2">
+                        3. Do I need to create an account?
+                    </h4>
+                    <div class="plus-icon">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="hidden minus-icon">
+                        <i class="fa-solid fa-minus"></i>
+                    </div>
+                </div>
+                <div class="hidden paragraph">
+                    <p class="">
+                        You can start by exploring our beginner lessons, interactive exercises, and quizzes. We also
+                        offer structured courses to
+                        guide you step by step.
+                    </p>
+                </div>
+            </div>
+            <div class="bg-gray-300 p-5 rounded-md mb-2">
+                <div class="flex items-center justify-between ">
+                    <h4 class="font-bold mb-2">
+                        4. How can I build my English vocabulary?
+                    </h4>
+                    <div class="plus-icon">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="hidden minus-icon">
+                        <i class="fa-solid fa-minus"></i>
+                    </div>
+                </div>
+                <div class="hidden paragraph">
+                    <p class="">
+                        You can start by exploring our beginner lessons, interactive exercises, and quizzes. We also
+                        offer structured courses to
+                        guide you step by step.
+                    </p>
+                </div>
+            </div>
+            <div class="bg-gray-300 p-5 rounded-md mb-2">
+                <div class="flex items-center justify-between ">
+                    <h4 class="font-bold mb-2">
+                        5. Do you offer certificates for completed courses?
+                    </h4>
+                    <div class="plus-icon">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <div class="hidden minus-icon">
+                        <i class="fa-solid fa-minus"></i>
+                    </div>
+                </div>
+                <div class="hidden paragraph">
+                    <p class="">
+                        You can start by exploring our beginner lessons, interactive exercises, and quizzes. We also
+                        offer structured courses to
+                        guide you step by step.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-[#EDF6FF] p-20 mt-30">
+        <div class=" max-w-[1400px] mx-auto">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="flex items-center  font-medium text-2xl">
+                        English
+                        <img src="./assets/logo.png" alt="">
+                        জানাল
+                    </h1>
+                    <p class="text-gray-600 font-bold my-2">
+                        ইংরেজি শিখুন সহজে
+                    </p>
+                    <p class="text-gray-600">
+                        Providing ED-Tech Applications since 2025
+                    </p>
+                </div>
+                <div>
+                    <p class="text-gray-600 font-bold my-2">
+                        Follow Us
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <i class="fa-brands fa-square-facebook"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                        <i class="fa-brands fa-square-instagram"></i>
+                        <i class="fa-brands fa-square-github"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="index.js"></script>
+</body>
+
+</html>
